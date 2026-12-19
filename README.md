@@ -7,19 +7,6 @@
 - Aline Riemer — RA: 832869
 - Thiago Proença Idro — RA: 771064
 
-## 1. Descrição
-
-O programa resolve o problema do Skyline, determinando a silhueta formada por um conjunto de edifícios.
-
-Cada edifício é representado por uma tripla `(e, h, d)`, em que:
-- `e`: coordenada horizontal esquerda;
-- `h`: altura do edifício;
-- `d`: coordenada horizontal direita.
-
-A saída é uma lista de pares `(x, h)`, indicando os pontos em que a altura da silhueta muda.
-
-A implementação utiliza obrigatoriamente o paradigma de Divisão e Conquista.
-
 ## 2. Execução
 
 O programa foi desenvolvido em Python 3.15.2.
