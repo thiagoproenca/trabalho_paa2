@@ -102,7 +102,7 @@ def gerarRelatorio(palavras, dicionario):
 
 def main():
     if len(sys.argv) != 4:
-        print("Uso: python corretor.py br-utf-8.txt entrada.txt saida.txt")
+        print("Uso: python corretor.py br-utf8.txt entrada.txt saida.txt")
         sys.exit(1)
 
     caminho_dicionario = sys.argv[1]
