@@ -1,0 +1,3 @@
+Olá, mundo!
+Este e um teste de corretor ortográfico.
+E nele todas as palavras são conhecidas.

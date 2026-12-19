@@ -1,0 +1,122 @@
+TOTAL_PALAVRAS 215
+TOTAL_DESCONHECIDAS 30
+2 9 M 3
+a 1
+d 1
+e 1
+8 7 porquê 3
+porque 1
+iorque 2
+parque 2
+9 7 bumbum 3
+bambu 2
+bambus 2
+bombom 2
+13 24 silicone 3
+silicosa 2
+silicoso 2
+selecione 3
+13 34 yeah 3
+ah 2
+ceai 2
+cear 2
+13 40 yeah 3
+ah 2
+ceai 2
+cear 2
+13 46 yeah 3
+ah 2
+ceai 2
+cear 2
+14 26 silicone 3
+silicosa 2
+silicoso 2
+selecione 3
+14 36 yeah 3
+ah 2
+ceai 2
+cear 2
+14 42 yeah 3
+ah 2
+ceai 2
+cear 2
+15 25 silicone 3
+silicosa 2
+silicoso 2
+selecione 3
+15 35 yeah 3
+ah 2
+ceai 2
+cear 2
+16 15 replay 3
+ampla 3
+amplas 3
+bela 3
+16 23 silicone 3
+silicosa 2
+silicoso 2
+selecione 3
+16 33 yeah 3
+ah 2
+ceai 2
+cear 2
+24 20 gay 3
+a 2
+ac 2
+agar 2
+26 1 Gay 3
+a 2
+ac 2
+agar 2
+27 13 oxente 3
+agente 2
+alente 2
+atente 2
+30 5 punk 3
+puna 1
+pune 1
+puni 1
+30 13 skinhead 3
+alinha 4
+alinhada 4
+alinhado 4
+31 5 gay 3
+a 2
+ac 2
+agar 2
+31 15 Mohammed 3
+chame 4
+chamei 4
+chamem 4
+41 4 Robocop 3
+reboco 2
+rebocou 2
+boboca 3
+41 12 gay 3
+a 2
+ac 2
+agar 2
+42 4 Robocop 3
+reboco 2
+rebocou 2
+boboca 3
+42 12 gay 3
+a 2
+ac 2
+agar 2
+43 4 Robocop 3
+reboco 2
+rebocou 2
+boboca 3
+43 12 gay 3
+a 2
+ac 2
+agar 2
+45 5 Robocop 3
+reboco 2
+rebocou 2
+boboca 3
+45 13 gay 3
+a 2
+ac 2
+agar 2

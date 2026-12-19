@@ -78,6 +78,28 @@ def sugerirCorrecoes(palavra, dicionario, k=3):
     return [ (candidata, distancia) for distancia, candidata in melhores ]
 
 
+def gerarRelatorio(palavras, dicionario):
+    cache = {}
+    blocos = []
+    desconhecidas = 0
+
+    for numero_linha, coluna, palavra in palavras:
+        minuscula = palavra.lower()
+        if minuscula in dicionario:
+            continue
+        desconhecidas += 1
+        if minuscula not in cache:
+            cache[minuscula] = sugerirCorrecoes(minuscula, dicionario)
+        sugestoes = cache[minuscula]
+
+        blocos.append(f"{numero_linha} {coluna} {palavra} {len(sugestoes)}")
+        for candidata, distancia in sugestoes:
+            blocos.append(f"{candidata} {distancia}")
+
+    linhas = [f"TOTAL_PALAVRAS {len(palavras)}",
+              f"TOTAL_DESCONHECIDAS {desconhecidas}"] + blocos
+    return "\n".join(linhas) + "\n"
+
 def main():
     if len(sys.argv) != 4:
         print("Uso: python corretor.py br-utf-8.txt entrada.txt saida.txt")
@@ -95,10 +117,10 @@ def main():
 
         palavras = extrairPalavras(texto)
 
-        # relatorio = gerarRelatorio(palavras, dicionario)
+        relatorio = gerarRelatorio(palavras, dicionario)
 
-        # with open(caminho_saida, "w", encoding="utf-8") as arquivo:
-        #     arquivo.write(relatorio)
+        with open(caminho_saida, "w", encoding="utf-8") as arquivo:
+            arquivo.write(relatorio)
 
     except FileNotFoundError as erro:
         print(f"Erro: arquivo não encontrado: {erro.filename}")
